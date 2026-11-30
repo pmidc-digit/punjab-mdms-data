@@ -3,15 +3,9 @@
   "moduleName": "gc-services-calculation",
   "CalculationAttribute": [
     {
-      "name": "Metered",
-      "code": "METERED",
-      "attribute": "Water consumption",
-      "active": true
-    },
-    {
       "name": "Non Metered",
       "code": "NONMETERED",
-      "attribute": "Pipe Size",
+      "attribute": "Flat",
       "active": true
     }
   ]
