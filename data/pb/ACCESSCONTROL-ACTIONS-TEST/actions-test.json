@@ -31460,6 +31460,43 @@
       "serviceCode": "PETREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 89009640,
+      "name": "PTR SLA Dependency Report",
+      "url": "url",
+      "displayName": "PTR SLA Dependency Report",
+      "orderNumber": 1,
+      "queryParams": "",
+      "parentModule": "SLA REPORTS",
+      "enabled": true,
+      "serviceCode": "SLAREPORTS",
+      "path": "SLA Reports.PTR SLA Dependency Report",
+      "navigationURL": "report/rainmaker-sla/PTRSLADependencyReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 89009650,
+      "name": "PTR SLA Dependency Report Metadata",
+      "url": "/report/rainmaker-sla/PTRSLADependencyReport/metadata/_get",
+      "displayName": "PTR SLA Dependency Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "SLAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89009660,
+      "name": "PTR SLA Dependency Report Get",
+      "url": "/report/rainmaker-sla/PTRSLADependencyReport/_get",
+      "displayName": "PTR SLA Dependency Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "SLAREPORTS",
+      "code": "null",
+      "path": ""
     }
   ]
 }
