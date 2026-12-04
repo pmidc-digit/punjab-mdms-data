@@ -73156,6 +73156,42 @@
       "tenantId": "pb"
     },
     {
+      "rolecode": "HRMS_ADMIN",
+      "actionid": 89001134,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001134,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 89001134,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "HRMS_ADMIN",
+      "actionid": 89001135,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001135,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 89001135,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
       "rolecode": "PET REPORTS",
       "actionid": 89009640,
       "actioncode": "",
