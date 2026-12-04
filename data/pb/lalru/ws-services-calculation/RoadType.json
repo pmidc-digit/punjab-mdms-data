@@ -13,21 +13,21 @@
       "id": 2,
       "name": "BM and Premix Road",
       "code": "BMPREMIXROAD",
-      "unitCost": 564,
+      "unitCost": 566,
       "isActive": true
     },
     {
       "id": 3,
       "name": "Berm Cutting (Katcha)",
       "code": "BERMCUTTINGKATCHA",
-      "unitCost": 20,
+      "unitCost": 21,
       "isActive": true
     },
     {
       "id": 4,
       "name": "Brick Paving",
       "code": "BRICKPAVING",
-      "unitCost": 108,
+      "unitCost": 106,
       "isActive": true
     },
     {
@@ -41,7 +41,7 @@
       "id": 6,
       "name": "Interlocking Paver Block",
       "code": "INTERLOCKINGPAVERBLOCK",
-      "unitCost": 638,
+      "unitCost": 637,
       "isActive": true
     },
     {
