@@ -59,8 +59,8 @@
     {
       "code": "pb.alawalpur",
       "name": "Alawalpur",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.bassipathana",
@@ -455,8 +455,8 @@
     {
       "code": "pb.amloh",
       "name": "Amloh",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.baghapurana",
@@ -563,8 +563,8 @@
     {
       "code": "pb.mansa",
       "name": "Mansa",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.maur",
@@ -737,8 +737,8 @@
     {
       "code": "pb.guruharsahai",
       "name": "Guruharsahai",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.kapurthala",
@@ -749,7 +749,7 @@
     {
       "code": "pb.khemkaran",
       "name": "Khemkaran",
-      "iswater": false,
+      "iswater": true,
       "issewerage": false
     },
     {
