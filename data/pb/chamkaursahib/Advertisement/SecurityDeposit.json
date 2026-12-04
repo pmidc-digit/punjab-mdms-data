@@ -1,7 +1,7 @@
 {
-  "tenantId": "pb.dhuri",
+  "tenantId": "pb.chamkaursahib",
   "moduleName": "Advertisement",
-  "SecurityFee": [
+  "SecurityDeposit": [
     {
       "rate": 0,
       "minAmount": null,

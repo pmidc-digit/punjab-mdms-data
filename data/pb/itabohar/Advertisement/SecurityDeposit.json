@@ -1,7 +1,7 @@
 {
-  "tenantId": "pb.rampuraphul",
+  "tenantId": "pb.itabohar",
   "moduleName": "Advertisement",
-  "SecurityFee": [
+  "SecurityDeposit": [
     {
       "rate": 30,
       "minAmount": null,

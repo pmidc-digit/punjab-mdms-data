@@ -1,7 +1,7 @@
 {
-  "tenantId": "pb.morinda",
+  "tenantId": "pb.nangal",
   "moduleName": "Advertisement",
-  "SecurityFee": [
+  "SecurityDeposit": [
     {
       "rate": 0,
       "minAmount": null,

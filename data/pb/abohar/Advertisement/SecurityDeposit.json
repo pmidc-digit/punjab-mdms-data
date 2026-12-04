@@ -1,9 +1,9 @@
 {
-  "tenantId": "pb.nangal",
+  "tenantId": "pb.abohar",
   "moduleName": "Advertisement",
-  "SecurityFee": [
+  "SecurityDeposit": [
     {
-      "rate": 0,
+      "rate": 30,
       "minAmount": null,
       "flatAmount": null,
       "maxAmount": 0,

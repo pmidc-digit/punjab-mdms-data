@@ -1,7 +1,7 @@
 {
-  "tenantId": "pb.bathinda",
+  "tenantId": "pb.itbathinda",
   "moduleName": "Advertisement",
-  "SecurityFee": [
+  "SecurityDeposit": [
     {
       "rate": 30,
       "minAmount": null,

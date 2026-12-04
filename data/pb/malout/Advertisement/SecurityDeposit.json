@@ -1,13 +1,13 @@
 {
-  "tenantId": "pb.itbathinda",
+  "tenantId": "pb.malout",
   "moduleName": "Advertisement",
-  "SecurityFee": [
+  "SecurityDeposit": [
     {
-      "rate": 30,
+      "rate": 0,
       "minAmount": null,
       "flatAmount": null,
-      "maxAmount": 600,
-      "fromFY": "2025-26",
+      "maxAmount": 0,
+      "fromFY": "2026-27",
       "startingDay": "1743465600000",
       "active": true
     }

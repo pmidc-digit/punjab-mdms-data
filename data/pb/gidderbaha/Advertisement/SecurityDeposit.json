@@ -1,7 +1,7 @@
 {
-  "tenantId": "pb.malout",
+  "tenantId": "pb.gidderbaha",
   "moduleName": "Advertisement",
-  "SecurityFee": [
+  "SecurityDeposit": [
     {
       "rate": 0,
       "minAmount": null,
