@@ -995,8 +995,8 @@
     {
       "code": "pb.patiala",
       "name": "Patiala",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.narotjaimalsingh",
