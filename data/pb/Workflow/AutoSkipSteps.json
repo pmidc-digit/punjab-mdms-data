@@ -78,7 +78,7 @@
         {
             "moduleName": "noc-service",
             "comment": "Auto Skip State",
-            "active": false,
+            "active": true,
             "businessService": [
                 "NOC_MC",
                 "NOC_NP"
