@@ -1,6 +1,6 @@
 {
   "tenantId": "pb",
-  "moduleName": "ACCESSCONTROL-OBPSROLE",
+  "moduleName": "ACCESSCONTROL-ROLES",
   "obpasExcludedRoles": [
     {
       "code": "OBPAS_BPA_LOW_RISE_APPROVER",
