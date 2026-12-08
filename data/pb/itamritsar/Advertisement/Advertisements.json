@@ -11,10 +11,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1019.95,
       "available": true,
       "locationCode": "GREEN_PARK",
-      "taxApplicable": true
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 2,
@@ -25,10 +28,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 839.5,
       "available": true,
       "locationCode": "HAUZ_KHAS",
-      "taxApplicable": true
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 3,
@@ -39,10 +45,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 912.93,
       "available": true,
       "locationCode": "GREEN_PARK",
-      "taxApplicable": true
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 4,
@@ -53,9 +62,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 897.71,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 5,
@@ -66,9 +79,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1048.45,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 6,
@@ -79,9 +96,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1030.9,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 7,
@@ -92,9 +113,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1094.18,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 8,
@@ -105,9 +130,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 857.68,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 9,
@@ -118,9 +147,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 956.07,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 10,
@@ -131,9 +164,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 840.9,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 11,
@@ -144,9 +181,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 896.36,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 12,
@@ -157,9 +198,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 980.57,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 13,
@@ -170,9 +215,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 839.94,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 14,
@@ -183,9 +232,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 890.55,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 15,
@@ -196,9 +249,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1023.02,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 16,
@@ -209,9 +266,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 992.2,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 17,
@@ -222,9 +283,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 896.89,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 18,
@@ -235,9 +300,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1005.22,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 19,
@@ -248,9 +317,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1069.88,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 20,
@@ -261,9 +334,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 834.06,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 21,
@@ -274,9 +351,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1068.82,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 22,
@@ -287,9 +368,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1037.19,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 23,
@@ -300,9 +385,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 932.08,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 24,
@@ -313,9 +402,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 877.81,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 25,
@@ -326,9 +419,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 1113.28,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 26,
@@ -339,9 +436,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 931.01,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 27,
@@ -352,9 +453,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 859.39,
       "available": true,
-      "locationCode": "GREEN_PARK"
+      "locationCode": "GREEN_PARK",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 28,
@@ -365,9 +470,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/12X8_1.jpg",
       "light": "With Light",
-      "price": 979.0,
+      "amount": 860.56,
       "available": true,
-      "locationCode": "HAUZ_KHAS"
+      "locationCode": "HAUZ_KHAS",
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 29,
@@ -378,9 +487,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/18X8_1.jpg",
       "light": "With Light",
-      "price": 1469.0,
+      "amount": 1622.14,
       "available": true,
-      "locationCode": null
+      "locationCode": null,
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 30,
@@ -391,9 +504,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/18X8_1.jpg",
       "light": "With Light",
-      "price": 1469.0,
+      "amount": 1514.71,
       "available": true,
-      "locationCode": null
+      "locationCode": null,
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 31,
@@ -404,9 +521,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/18X8_1.jpg",
       "light": "With Light",
-      "price": 1469.0,
+      "amount": 1604.35,
       "available": true,
-      "locationCode": null
+      "locationCode": null,
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 32,
@@ -417,9 +538,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/18X8_1.jpg",
       "light": "With Light",
-      "price": 1469.0,
+      "amount": 1570.24,
       "available": true,
-      "locationCode": null
+      "locationCode": null,
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 33,
@@ -430,9 +555,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/18X8_1.jpg",
       "light": "With Light",
-      "price": 1469.0,
+      "amount": 1484.97,
       "available": true,
-      "locationCode": null
+      "locationCode": null,
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 34,
@@ -443,9 +572,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/18X8_1.jpg",
       "light": "With Light",
-      "price": 1469.0,
+      "amount": 1677.5,
       "available": true,
-      "locationCode": null
+      "locationCode": null,
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 35,
@@ -456,9 +589,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/18X8_1.jpg",
       "light": "With Light",
-      "price": 1469.0,
+      "amount": 1415.47,
       "available": true,
-      "locationCode": null
+      "locationCode": null,
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     },
     {
       "id": 36,
@@ -469,9 +606,13 @@
       "height": 8,
       "imageSrc": "https://advertisement.mcbathinda.com/Uploads/Unipole/18X8_1.jpg",
       "light": "With Light",
-      "price": 1469.0,
+      "amount": 1491.93,
       "available": true,
-      "locationCode": null
+      "locationCode": null,
+      "feeType": "ADV_BOOKING_FEES",
+      "taxApplicable": true,
+      "scheduleType": "DAILY",
+      "rentalType": "DAILY"
     }
   ]
 }
