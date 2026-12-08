@@ -73214,6 +73214,18 @@
       "actionid": 89009660,
       "actioncode": "",
       "tenantId": "pb"
+    },
+    {
+      "rolecode": "WS_CEMP",
+      "actionid": 89009661,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "SW_CEMP",
+      "actionid": 89009662,
+      "actioncode": "",
+      "tenantId": "pb"
     }
   ]
 }

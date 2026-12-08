@@ -31571,6 +31571,28 @@
       "serviceCode": "SLAREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 89009661,
+      "name": "WS Bill generation status search",
+      "url": "/ws-calculator/watercharges/scheduler/_statusSearch",
+      "displayName": "WS Bill Generation Status Search",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "ws-calculator",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89009662,
+      "name": "SW Bill generation status search",
+      "url": "/sw-calculator/seweragecharges/scheduler/_statusSearch",
+      "displayName": "SW Bill Generation Status Search",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "sw-calculator",
+      "code": "null",
+      "path": ""
     }
   ]
 }
