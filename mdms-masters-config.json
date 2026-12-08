@@ -104,6 +104,11 @@
       "masterName": "roleGroups",
       "isStateLevel": true,
       "uniqueKeys": []
+    },
+    "obps_role": {
+      "masterName": "obpsRole",
+      "isStateLevel": true,
+      "uniqueKeys": []
     }
   },
   "ACCESSCONTROL-ROLEACTIONS": {
