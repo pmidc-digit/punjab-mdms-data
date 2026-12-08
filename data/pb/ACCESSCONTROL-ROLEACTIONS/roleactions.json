@@ -20001,6 +20001,12 @@
       "tenantId": "pb"
     },
     {
+      "rolecode": "POWER_DELEGATION",
+      "actionid": 8900810,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
       "rolecode": "HRMS_ADMIN",
       "actionid": 2057,
       "actioncode": "",

@@ -31207,6 +31207,20 @@
       "leftIcon": "social:people"
     },
     {
+      "id": 8900810,
+      "name": "POWERDELEGATION",
+      "url": "url",
+      "displayName": "Power Delegation",
+      "orderNumber": 100,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "OBPASADMIN",
+      "code": "null",
+      "navigationURL": "/digit-ui/employee/transferAppointment/powerDelegation",
+      "path": "Transfer Appointment.Power Delegation",
+      "leftIcon": "social:people"
+    },
+    {
       "id": 216561,
       "name": "ReceiptRegisterReport",
       "url": "/report/pt-reports/PTReceiptRegister/metadata/_get",

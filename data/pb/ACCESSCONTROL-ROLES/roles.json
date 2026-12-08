@@ -309,6 +309,12 @@
       "groupId": "025"
     },
     {
+      "code": "POWER_DELEGATION",
+      "name": "POWER DELEGATION",
+      "description": "Administrator which can delegate OBPAS power",
+      "groupId": "025"
+    },
+    {
       "code": "GIS_USER",
       "name": "GIS USER",
       "description": "Role For GIS Search",
