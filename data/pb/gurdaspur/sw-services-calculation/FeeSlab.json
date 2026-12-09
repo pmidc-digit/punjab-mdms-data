@@ -25,7 +25,7 @@
           "usageType":"DOMESTIC"
         },
         {
-          "fromPlotSize":"0,01",
+          "fromPlotSize":"0.01",
           "toPlotSize":"125.00",
           "securityDeposit":"2000",
           "usageType":"COMMERCIAL"
