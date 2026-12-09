@@ -361,7 +361,7 @@
 					"OccupancyName": "Apartment/Flat",
 					"minPlotArea": 2000,
 					"maxPlotArea": 2147483647,
-					"NormalFAR": 1.2,
+					"NormalFAR": 2.0,
 					"PurchasableFAR": 1.0,
 					"isActive": true,
 					"minRoad": 18,
@@ -416,6 +416,18 @@
 						{
 							"height": 55,
 							"setback": 16
+						},
+						{
+							"height": 60,
+							"setback": 16
+						},
+						{
+							"height": 65,
+							"setback": 16
+						},
+						{
+							"height": 70,
+							"setback": 16
 						}
 					],
 					"rearSetBack": [
@@ -465,6 +477,18 @@
 						},
 						{
 							"height": 55,
+							"setback": 16
+						},
+						{
+							"height": 60,
+							"setback": 16
+						},
+						{
+							"height": 65,
+							"setback": 16
+						},
+						{
+							"height": 70,
 							"setback": 16
 						}
 					],
@@ -516,6 +540,18 @@
 						{
 							"height": 55,
 							"setback": 16
+						},
+						{
+							"height": 60,
+							"setback": 16
+						},
+						{
+							"height": 65,
+							"setback": 16
+						},
+						{
+							"height": 70,
+							"setback": 16
 						}
 					],
 					"sideSetBack2": [
@@ -565,6 +601,18 @@
 						},
 						{
 							"height": 55,
+							"setback": 16
+						},
+						{
+							"height": 60,
+							"setback": 16
+						},
+						{
+							"height": 65,
+							"setback": 16
+						},
+						{
+							"height": 70,
 							"setback": 16
 						}
 					],
