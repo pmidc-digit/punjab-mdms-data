@@ -4,8 +4,18 @@
     "PaymentGateway": [
         {
             "gateway": "RAZORPAY",
-            "active": false,
+            "active": true,
             "businessService": [
+                "BPA.NC_APP_FEE",
+                "BPA.NC_OC_APP_FEE",
+                "obpas_noc",
+                "LAYOUT.PAY1",
+                "LAYOUT.PAY2",
+                "BPAREG",
+                "CLU.PAY1",
+                "CLU.PAY2",
+                "BPA.NC_SAN_FEE",
+                "BPA.NC_OC_SAN_FEE"
             ]
         },
         {
@@ -31,17 +41,7 @@
                 "FIRENOC",
                 "MCS",
                 "NDC",
-                "SW_OLD",
-                "BPA.NC_APP_FEE",
-                "BPA.NC_OC_APP_FEE",
-                "obpas_noc",
-                "LAYOUT.PAY1",
-                "LAYOUT.PAY2",
-                "BPAREG",
-                "CLU.PAY1",
-                "CLU.PAY2",
-                "BPA.NC_SAN_FEE",
-                "BPA.NC_OC_SAN_FEE"
+                "SW_OLD"
             ]
         },
         {
