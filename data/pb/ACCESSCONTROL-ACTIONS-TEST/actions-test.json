@@ -31630,6 +31630,43 @@
       "serviceCode": "OBPASBPAREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 89008071,
+      "name": "OBPAS Successful Payment Report",
+      "url": "url",
+      "displayName": "OBPAS Successful Payment Report",
+      "orderNumber": 3,
+      "queryParams": "",
+      "parentModule": "BUILDING PLAN REPORTS",
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
+      "path": "BUILDING PLAN REPORTS.OBPAS Successful Payment Report",
+      "navigationURL": "report/rainmaker-obpas_bpa/OBPAS_Successful_Payment_Report",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 89008072,
+      "name": "OBPAS Successful Payment Report",
+      "url": "/report/rainmaker-obpas_bpa/OBPAS_Successful_Payment_Report/metadata/_get",
+      "displayName": "OBPAS Successful Payment Report",
+      "orderNumber": 3,
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89008073,
+      "name": "OBPAS Successful Payment Report",
+      "url": "/report/rainmaker-obpas_bpa/OBPAS_Successful_Payment_Report/_get",
+      "displayName": "OBPAS Successful Payment Report",
+      "orderNumber": 3,
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
+      "code": "null",
+      "path": ""
     }
   ]
 }
