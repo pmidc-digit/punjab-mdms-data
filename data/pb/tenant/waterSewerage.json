@@ -77,8 +77,8 @@
     {
       "code": "pb.hariana",
       "name": "Hariana",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.shamchurasi",
@@ -443,8 +443,8 @@
     {
       "code": "pb.lehragaga",
       "name": "Lehragaga",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.ahmedgarh",
@@ -551,8 +551,8 @@
     {
       "code": "pb.longowal",
       "name": "Longowal",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.maloud",
@@ -683,8 +683,8 @@
     {
       "code": "pb.bhikhi",
       "name": "Bhikhi",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.bhuchomandi",
@@ -750,7 +750,7 @@
       "code": "pb.khemkaran",
       "name": "Khemkaran",
       "iswater": false,
-      "issewerage": false
+      "issewerage": true
     },
     {
       "code": "pb.kothaguru",
@@ -995,8 +995,8 @@
     {
       "code": "pb.patiala",
       "name": "Patiala",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.narotjaimalsingh",
