@@ -53,7 +53,7 @@
     {
       "code": "pb.adampur",
       "name": "Adampur",
-      "iswater": false,
+      "iswater": true,
       "issewerage": false
     },
     {
@@ -167,7 +167,7 @@
     {
       "code": "pb.bhawanigarh",
       "name": "Bhawanigarh",
-      "iswater": false,
+      "iswater": true,
       "issewerage": false
     },
     {
@@ -653,8 +653,8 @@
     {
       "code": "pb.jandialaguru",
       "name": "Jandialaguru",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.amargarh",
@@ -750,7 +750,7 @@
       "code": "pb.khemkaran",
       "name": "Khemkaran",
       "iswater": false,
-      "issewerage": true
+      "issewerage": false
     },
     {
       "code": "pb.kothaguru",
@@ -761,8 +761,8 @@
     {
       "code": "pb.majitha",
       "name": "Majitha",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.mandigobindgarh",
@@ -821,8 +821,8 @@
     {
       "code": "pb.anandpursahib",
       "name": "Anandpursahib",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.bhagtabhai",
