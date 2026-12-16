@@ -315,6 +315,12 @@
       "groupId": "025"
     },
     {
+      "code": "WORKFLOW_CUSTOMIZATION",
+      "name": "WORKFLOW CUSTOMIZATION",
+      "description": "Administrator which can customize OBPAS workflow states",
+      "groupId": "025"
+    },
+    {
       "code": "GIS_USER",
       "name": "GIS USER",
       "description": "Role For GIS Search",
