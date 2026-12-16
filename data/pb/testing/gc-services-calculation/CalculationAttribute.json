@@ -5,7 +5,7 @@
     {
       "name": "Non Metered",
       "code": "Non Metered",
-      "attribute": "PLOT_BASED",
+      "attribute": "Flat",
       "active": true
     }
   ]
