@@ -53,7 +53,7 @@
     {
       "code": "pb.adampur",
       "name": "Adampur",
-      "iswater": true,
+      "iswater": false,
       "issewerage": false
     },
     {
@@ -167,7 +167,7 @@
     {
       "code": "pb.bhawanigarh",
       "name": "Bhawanigarh",
-      "iswater": true,
+      "iswater": false,
       "issewerage": false
     },
     {
@@ -215,8 +215,8 @@
     {
       "code": "pb.kartarpur",
       "name": "Kartarpur",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.machhiwara",
@@ -251,8 +251,8 @@
     {
       "code": "pb.rajpura",
       "name": "Rajpura",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.samana",
@@ -521,8 +521,8 @@
     {
       "code": "pb.kharar",
       "name": "Kharar",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.kotissekhan",
@@ -539,8 +539,8 @@
     {
       "code": "pb.kurali",
       "name": "Kurali",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.lohiankhas",
@@ -653,8 +653,8 @@
     {
       "code": "pb.jandialaguru",
       "name": "Jandialaguru",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.amargarh",
@@ -689,8 +689,8 @@
     {
       "code": "pb.bhuchomandi",
       "name": "Bhuchomandi",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.budhlada",
@@ -761,8 +761,8 @@
     {
       "code": "pb.majitha",
       "name": "Majitha",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.mandigobindgarh",
@@ -821,8 +821,8 @@
     {
       "code": "pb.anandpursahib",
       "name": "Anandpursahib",
-      "iswater": true,
-      "issewerage": true
+      "iswater": false,
+      "issewerage": false
     },
     {
       "code": "pb.bhagtabhai",
