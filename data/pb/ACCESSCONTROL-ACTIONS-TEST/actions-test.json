@@ -31747,6 +31747,17 @@
       "serviceCode": "OBPASBPAREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 89008074,
+      "name": "Delete Meter Reading",
+      "url": "/ws-calculator/meterConnection/_delete",
+      "displayName": "Delete Unpaid Meter Reading",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "ws-calculator",
+      "code": "null",
+      "path": ""
     }
   ]
 }

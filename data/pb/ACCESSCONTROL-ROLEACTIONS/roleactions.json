@@ -73580,6 +73580,18 @@
       "actionid": 8911005,
       "actioncode": "RNL",
       "tenantId": "pb"
+    },
+    {
+      "rolecode": "WS_CEMP",
+      "actionid": 89008074,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "WS_DOC_VERIFIER",
+      "actionid": 89008074,
+      "actioncode": "",
+      "tenantId": "pb"
     }
   ]
 }
