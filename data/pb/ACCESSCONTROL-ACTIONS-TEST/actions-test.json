@@ -31758,6 +31758,65 @@
       "serviceCode": "ws-calculator",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 8825551,
+      "name": "Pendency Report",
+      "url": "/report/rainmaker-common/_get",
+      "displayName": "Pendency Report",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "PENDENCYREPORTS",
+      "code": "null",
+      "path": "Pendency Report"
+    },
+    {
+      "id": 8825562,
+      "name": "Pendency Report Metadata",
+      "url": "/report/rainmaker-common/metadata/_get",
+      "displayName": "Pendency Report Metadata",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "PENDENCYREPORTS",
+      "code": "null",
+      "path": "Pendency Report"
+    },
+    {
+      "id": 890080741,
+      "name": "Pendency Report",
+      "url": "url",
+      "displayName": "Pendency Report",
+      "orderNumber": 1,
+      "queryParams": "",
+      "parentModule": "PENDENCY REPORTS",
+      "enabled": true,
+      "serviceCode": "PENDENCYREPORTS",
+      "path": "PENDENCY REPORTS.Pendency Report",
+      "navigationURL": "report/rainmaker-common/PendencyReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 890080752,
+      "name": "Pendency Report",
+      "url": "/report/rainmaker-common/PendencyReport/metadata/_get",
+      "displayName": "Pendency Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "PENDENCYREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 890080763,
+      "name": "Pendency Report",
+      "url": "/report/rainmaker-common/PendencyReport/_get",
+      "displayName": "Pendency Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "PENDENCYREPORTS",
+      "code": "null",
+      "path": ""
     }
   ]
 }
