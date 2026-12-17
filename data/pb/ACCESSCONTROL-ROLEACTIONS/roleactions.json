@@ -73592,6 +73592,96 @@
       "actionid": 89008074,
       "actioncode": "",
       "tenantId": "pb"
+    },
+    {
+      "rolecode": "Pendency Reports",
+      "actionid": 8825551,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "Pendency Reports",
+      "actionid": 8825562,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 8825551,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 8825562,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 8825551,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 8825562,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "Pendency Reports",
+      "actionid": 890080741,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "Pendency Reports",
+      "actionid": 890080752,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "Pendency Reports",
+      "actionid": 890080763,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 890080741,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 890080752,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 890080763,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 890080741,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 890080752,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 890080763,
+      "actioncode": "",
+      "tenantId": "pb"
     }
   ]
 }
