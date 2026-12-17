@@ -1392,6 +1392,26 @@
       "verificationDocument": [],
       "active": true
     },
+     {
+      "code": "GOODS.SALESTORAGE.TST-140",
+      "uom": null,
+      "applicationDocument": [
+        "OWNERIDPROOF",
+        "OWNERSHIPPROOF"
+      ],
+      "verificationDocument": [],
+      "active": true
+    },
+     {
+      "code": "GOODS.SALESTORAGE.TST-141",
+      "uom": null,
+      "applicationDocument": [
+        "OWNERIDPROOF",
+        "OWNERSHIPPROOF"
+      ],
+      "verificationDocument": [],
+      "active": true
+    },
     {
       "code": "GOODS.WHOLESALE.TST-140",
       "uom": null,
@@ -2931,6 +2951,62 @@
       ],
       "verificationDocument": [],
       "active": true
+    },
+    {
+      "code": "SERVICES.NGBS.TST-295",
+      "uom": null,
+      "applicationDocument": [
+        {
+          "applicationType": "NEW",
+          "documentList": [
+            "OWNERIDPROOF",
+            "OWNERSHIPPROOF",
+            "OWNERPHOTO"
+          ]
+        },
+        {
+          "applicationType": "RENEWAL",
+          "documentList": [
+            "OWNERIDPROOF",
+            "OWNERSHIPPROOF",
+            "OWNERPHOTO",
+            "OLDLICENCENO"
+          ]
+        }
+      ],
+      "verificationDocument": [],
+      "active": true,
+      "ishazardous":false,
+      "type": "TL",
+      "validityPeriod": null
+    },
+     {
+      "code": "SERVICES.NGBS.TST-296",
+      "uom": null,
+      "applicationDocument": [
+        {
+          "applicationType": "NEW",
+          "documentList": [
+            "OWNERIDPROOF",
+            "OWNERSHIPPROOF",
+            "OWNERPHOTO"
+          ]
+        },
+        {
+          "applicationType": "RENEWAL",
+          "documentList": [
+            "OWNERIDPROOF",
+            "OWNERSHIPPROOF",
+            "OWNERPHOTO",
+            "OLDLICENCENO"
+          ]
+        }
+      ],
+      "verificationDocument": [],
+      "active": true,
+      "ishazardous":false,
+      "type": "TL",
+      "validityPeriod": null
     }
   ]
 }
