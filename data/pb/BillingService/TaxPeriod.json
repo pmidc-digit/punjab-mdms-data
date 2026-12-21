@@ -4687,6 +4687,14 @@
       "service": "RT.Use_Of_Land_And_Occupation_Charges",
       "code": "USEOFLANDOCUPATION",
       "financialYear": "2000-29"
+    },
+	{
+      "fromDate": 1711929600000,
+      "toDate": 2027462340000,
+      "periodCycle": "ANNUAL",
+      "service": "FIRENOC",
+      "code": "FIRENOC",
+      "financialYear": "2024-34"
     }
   ]
 }
