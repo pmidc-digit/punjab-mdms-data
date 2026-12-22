@@ -33,7 +33,7 @@
             "businessService": [
                 "FIRENOC"
             ]
-        }
+        },
         {
             "gateway": "OBPASRAZORPAY",
             "active": true,
