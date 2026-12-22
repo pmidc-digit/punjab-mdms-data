@@ -22,12 +22,18 @@
                 "PT",
                 "chb-services",
                 "WS_OLD",
-                "FIRENOC",
                 "MCS",
                 "NDC",
                 "SW_OLD"
             ]
         },
+        {
+            "gateway": "RAZORPAY",
+            "active": true,
+            "businessService": [
+                "FIRENOC"
+            ]
+        }
         {
             "gateway": "OBPASRAZORPAY",
             "active": true,
