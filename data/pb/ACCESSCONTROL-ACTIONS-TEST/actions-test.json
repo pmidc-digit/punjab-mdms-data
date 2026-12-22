@@ -31808,9 +31808,9 @@
     },
     {
       "id": 8825562,
-      "name": "Pendency Report Metadata",
+      "name": "Pendency Report",
       "url": "/report/rainmaker-pendency/metadata/_get",
-      "displayName": "Pendency Report Metadata",
+      "displayName": "Pendency Report",
       "orderNumber": 0,
       "enabled": true,
       "serviceCode": "PENDENCYREPORTS",
@@ -31840,7 +31840,6 @@
       "orderNumber": 1,
       "enabled": true,
       "serviceCode": "PENDENCYREPORTS",
-      "code": "null",
       "path": ""
     },
     {
@@ -31851,7 +31850,6 @@
       "orderNumber": 1,
       "enabled": true,
       "serviceCode": "PENDENCYREPORTS",
-      "code": "null",
       "path": ""
     },
     {
