@@ -1422,6 +1422,12 @@
       "name": "OBPAS NoC Rollback Approver",
       "description": "OBPAS NOC Rollback Approver",
       "groupId": "004"
+    },
+    {
+      "code": "OBPAS_BPA_CTP",
+      "name": "OBPAS BPA CTP",
+      "description": "CTP for Building Plan",
+      "groupId": "025"
     }
   ]
 }
