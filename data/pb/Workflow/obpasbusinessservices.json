@@ -3,7 +3,7 @@
   "moduleName": "Workflow",
   "obpasbusinessservices": [
     {
-      "ulbType": "NP",
+      "ulbType": "Municipal Council / Nagar Panchayat",
       "businessservice": [
         "BPA_NP",
         "BPA_NP_HIGH",
@@ -18,7 +18,7 @@
       ]
     },
     {
-      "ulbType": "MC",
+      "ulbType": "Municipal Corporation",
       "businessservice": [
         "BPA_MC",
         "BPA_MC_HIGH",
