@@ -7425,14 +7425,14 @@
       "scissorImg": "https://mseva.lgpunjab.gov.in/filestore/v1/files/viewfile/?name=pb%2FNOC%2FAugust%2F7%2F1786084684888iWKgUPwNgu.png"
     },
     {
-      "code": "pb.quadian",
+      "code": "pb.qadian",
       "ulbName": "Qadian",
       "ulbCode": "QADIA",
       "ulbLgdCode": "248266",
       "districtCode": "GUR",
       "districtLgdCode": "035",
-      "name": "Quadian",
-      "description": "Quadian",
+      "name": "qadian",
+      "description": "qadian",
       "logoId": "https://mseva.lgpunjab.gov.in/filestore/v1/files/viewfile/?name=pb%2Fundefined%2FOctober%2F14%2F1760436436335wQHXQTNuNL.png",
       "imageId": null,
       "domainUrl": "https://mseva.lgpunjab.gov.in/",
@@ -7444,8 +7444,8 @@
         "Mon - Fri": "9.00 AM - 5.00 PM"
       },
       "city": {
-        "name": "Quadian",
-        "localName": "Quadian",
+        "name": "qadian",
+        "localName": "qadian",
         "districtCode": "8",
         "districtLgdCode": "035",
         "districtName": "Gurdaspur",
