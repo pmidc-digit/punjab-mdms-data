@@ -21804,6 +21804,17 @@
       "code": "null",
       "path": "Property Report"
     },
+	{
+      "id": 7891576,
+      "name": "PT Report",
+      "url": "/report/rainmaker-pt/count/_get",
+      "displayName": "PT Report",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "PROPERTYREPORTS",
+      "code": "null",
+      "path": "Property Report"
+    },
     {
       "id": 23451576,
       "name": "PT Report",
