@@ -74018,6 +74018,48 @@
       "actionid": 88255511,
       "actioncode": "",
       "tenantId": "pb"
+    },
+	{
+      "rolecode": "PTCEMP",
+      "actionid": 7891576,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "PTFEMP",
+      "actionid": 7891576,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 7891576,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "SEVA_KENDRA_EMP",
+      "actionid": 7891576,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "PT_DOC_VERIFIER",
+      "actionid": 7891576,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "PT_FIELD_INSPECTOR",
+      "actionid": 7891576,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "PT_APPROVER",
+      "actionid": 7891576,
+      "actioncode": "",
+      "tenantId": "pb"
     }
   ]
 }
