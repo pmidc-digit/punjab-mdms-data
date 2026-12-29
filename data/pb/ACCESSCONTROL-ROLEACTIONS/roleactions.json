@@ -74007,19 +74007,7 @@
       "actioncode": "",
       "tenantId": "pb"
     },
-    {
-      "rolecode": "OBPAS REPORTS",
-      "actionid": 88255622,
-      "actioncode": "",
-      "tenantId": "pb"
-    },
-    {
-      "rolecode": "OBPAS REPORTS",
-      "actionid": 88255511,
-      "actioncode": "",
-      "tenantId": "pb"
-    },
-	{
+	  {
       "rolecode": "PTCEMP",
       "actionid": 7891576,
       "actioncode": "",
@@ -74058,6 +74046,42 @@
     {
       "rolecode": "PT_APPROVER",
       "actionid": 7891576,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 88255622,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 88255511,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "EMPLOYEE",
+      "actionid": 88255622,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "EMPLOYEE",
+      "actionid": 88255511,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 88255511,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 88255622,
       "actioncode": "",
       "tenantId": "pb"
     }
