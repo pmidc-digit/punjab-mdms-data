@@ -74084,6 +74084,42 @@
       "actionid": 88255622,
       "actioncode": "",
       "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001171,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001182,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001193,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001201,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001212,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001223,
+      "actioncode": "",
+      "tenantId": "pb"
     }
   ]
 }

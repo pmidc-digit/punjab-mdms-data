@@ -31919,6 +31919,80 @@
       "serviceCode": "egov-searcher",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 89001171,
+      "name": "State Ws Defaulter Report",
+      "url": "url",
+      "displayName": "State Ws Defaulter Report",
+      "orderNumber": 3,
+      "queryParams": "",
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "",
+      "path": "State Reports.WS.StateWsDefaulterReport",
+      "navigationURL": "report/rainmaker-ws/StateWsDefaulterReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 89001182,
+      "name": "State Ws Defaulter Report",
+      "url": "/report/rainmaker-ws/StateWsDefaulterReport/metadata/_get",
+      "displayName": "State Ws Defaulter Report",
+      "orderNumber": 3,
+      "enabled": true,
+      "serviceCode": "WSREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89001193,
+      "name": "State Ws Defaulter Report",
+      "url": "/report/rainmaker-ws/StateWsDefaulterReport/_get",
+      "displayName": "State Ws Defaulter Report",
+      "orderNumber": 3,
+      "enabled": true,
+      "serviceCode": "WSREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89001201,
+      "name": "State Sw Defaulter Report",
+      "url": "url",
+      "displayName": "State Sw Defaulter Report",
+      "orderNumber": 4,
+      "queryParams": "",
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "",
+      "path": "State Reports.WS.StateSwDefaulterReport",
+      "navigationURL": "report/rainmaker-ws/StateSwDefaulterReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 89001212,
+      "name": "State Sw Defaulter Report",
+      "url": "/report/rainmaker-ws/StateSwDefaulterReport/metadata/_get",
+      "displayName": "State Sw Defaulter Report",
+      "orderNumber": 4,
+      "enabled": true,
+      "serviceCode": "WSREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89001223,
+      "name": "State Sw Defaulter Report",
+      "url": "/report/rainmaker-ws/StateSwDefaulterReport/_get",
+      "displayName": "State Sw Defaulter Report",
+      "orderNumber": 4,
+      "enabled": true,
+      "serviceCode": "WSREPORTS",
+      "code": "null",
+      "path": ""
     }
   ]
 }
