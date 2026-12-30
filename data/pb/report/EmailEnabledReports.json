@@ -4,11 +4,13 @@
   "EmailEnabledReports": [
     {
       "code": "ReceiptRegister_V2",
-      "active": true
+      "active": true,
+      "maxInline": 15
     },
     {
       "code": "StateCollectionsReport",
-      "active": true
+      "active": true,
+      "maxInline": 60
     }
   ]
 }
