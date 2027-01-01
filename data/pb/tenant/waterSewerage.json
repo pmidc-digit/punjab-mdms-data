@@ -407,8 +407,8 @@
     {
       "code": "pb.rahon",
       "name": "Rahon",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.rajasansi",
@@ -659,8 +659,8 @@
     {
       "code": "pb.amargarh",
       "name": "Amargarh",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.banur",
@@ -917,14 +917,14 @@
     {
       "code": "pb.moonak",
       "name": "Moonak",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.dhariwal",
       "name": "Dhariwal",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.rampura",
@@ -959,8 +959,8 @@
     {
       "code": "pb.phagwara",
       "name": "Phagwara",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.pathankot",
@@ -977,14 +977,14 @@
     {
       "code": "pb.amritsar",
       "name": "Amritsar",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.itpatiala",
       "name": "IT Patiala",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.mohali",
@@ -995,8 +995,8 @@
     {
       "code": "pb.patiala",
       "name": "Patiala",
-      "iswater": false,
-      "issewerage": false
+      "iswater": true,
+      "issewerage": true
     },
     {
       "code": "pb.narotjaimalsingh",
